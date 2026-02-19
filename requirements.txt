@@ -1,0 +1,9 @@
+# Grabador RealSense
+pyrealsense2>=2.50
+opencv-python>=4.5
+Pillow>=9.0
+numpy>=1.21
+
+# Extracción de nubes de puntos
+open3d>=0.17          # guardado PLY eficiente (opcional pero recomendado)
+scikit-image>=0.19    # esqueletización de máscara de grieta (opcional)

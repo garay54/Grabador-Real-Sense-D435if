@@ -1,0 +1,16 @@
+# Datos de grabación
+grabaciones/
+*.npy
+*.mp4
+*.ply
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# VS Code
+.vscode/
