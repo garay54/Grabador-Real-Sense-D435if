@@ -1,3 +1,19 @@
+# RealSense D435i / D435if Capture Suite
+
+## Portfolio summary / Resumen de portafolio
+
+Grabador-Real-Sense-D435if provides capture and extraction tools for Intel RealSense depth-camera workflows. It supports RGB/depth capture, headless recording, and point-cloud extraction for later computer vision or infrastructure-inspection experiments.
+
+Grabador-Real-Sense-D435if ofrece herramientas de captura y extraccion para flujos de trabajo con camaras de profundidad Intel RealSense. Soporta captura RGB/profundidad, grabacion sin interfaz y extraccion de nubes de puntos para experimentos posteriores de vision por computadora o inspeccion de infraestructura.
+
+**Technologies / Tecnologias:** Python, Intel RealSense SDK, RGB-D capture, point clouds.
+
+**Project status / Estado:** Practical utility repository for data acquisition.
+
+**Next steps / Proximos pasos:** consolidate overlapping RealSense scripts, add platform notes, and document example capture sessions.
+
+---
+
 # RealSense D435i — Suite de Captura y Análisis 3D
 
 Conjunto de herramientas Python para capturar, grabar y procesar los **4 canales** de la cámara **Intel RealSense D435i** (RGB, Profundidad, IR Izquierdo, IR Derecho), además de extraer nubes de puntos 3D y medir longitudes reales de grietas en el espacio.
